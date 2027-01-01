@@ -35,7 +35,7 @@ jobs:
       - uses: $/.github/actions/setup-native
         with:
           sdl: 'false'
-      - uses: taiki-e/install-action@7623a79cdfecb99d681017af368ca353d9f49bb5 # v2.87.19
+      - uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: wasm-pack@0.15.0
 
@@ -43,7 +43,7 @@ jobs:
       # ships should come from a cache another workflow could have written.
       - run: ./scripts/build-web.sh --roms
 
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: web
 
